@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1021-remove-outermost-parentheses) |
@@ -348,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0232-implement-queue-using-stacks) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
