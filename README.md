@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0217-contains-duplicate) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0068-text-justification) |
+| [0205-isomorphic-strings](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0205-isomorphic-strings) |
 | [0301-remove-invalid-parentheses](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0678-valid-parenthesis-string) |
