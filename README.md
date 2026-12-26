@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0877-stone-game) |
 | [1004-max-consecutive-ones-iii](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1004-max-consecutive-ones-iii) |
+| [1324-print-words-vertically](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1324-print-words-vertically) |
 | [1470-shuffle-the-array](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1470-shuffle-the-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1539-kth-missing-positive-number](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1539-kth-missing-positive-number) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1021-remove-outermost-parentheses) |
+| [1324-print-words-vertically](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1324-print-words-vertically) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0068-text-justification) |
 | [0289-game-of-life](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0495-teemo-attacking) |
+| [1324-print-words-vertically](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1324-print-words-vertically) |
 | [1929-concatenation-of-array](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1929-concatenation-of-array) |
 | [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2243-calculate-digit-sum-of-a-string) |
