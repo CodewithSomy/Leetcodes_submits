@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0242-valid-anagram) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0242-valid-anagram) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0068-text-justification) |
 | [0205-isomorphic-strings](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/CodewithSomy/Leetcodes_submits/tree/master/0678-valid-parenthesis-string) |
